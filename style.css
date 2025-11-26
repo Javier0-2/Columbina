@@ -1,0 +1,66 @@
+* {
+    margin: 0%;
+    padding: 0%;
+}
+
+.fond {
+    width: 100%;
+    height: auto;
+    mask-image: linear-gradient(to bottom, black 50%, transparent 100%);
+    -webkit-mask-image: linear-gradient(to bottom, black 50%, transparent 100%);
+}
+
+H1 {
+    margin: 90px;
+    text-align: center;
+}
+
+h2 {
+    text-align: center;
+    margin-top: 90px;
+}
+
+p {
+    font-size: 20px;
+    margin: 30px;
+}
+
+.tex {
+    margin: 30px;
+}
+
+.tex2 {
+    margin: 30px;
+}
+
+.lumi-div {
+    margin: 90px, 0;
+    padding: 30px;
+}
+
+.laumi{
+    margin: 20px;
+    float: right;
+}
+
+.box {
+    width: 100%;
+    height: 200px;
+    background: url(Img/need-columbina-memes-v0-8i8fyao88hqf1.jpeg)center / cover fixed no-repeat;
+    background-blend-mode: darken;
+}
+
+.fomd {
+    width: 100%;
+    height: auto;
+    mask-image: linear-gradient(to top, black 50%, transparent 100%);
+    -webkit-mask-image: linear-gradient(to top, black 50%, transparent 100%);
+}
+
+footer { 
+    padding: 50px;
+    font-size: 50px;
+    color: white;
+    text-align: center;
+    background-color: grey;
+}
